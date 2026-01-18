@@ -207,7 +207,7 @@ def main():
                     logger.error(f"Fallo en época {e}, red {ex['cfg']['name']}: {ex_err}")
                     continue
             
-            if e == 0 or (e + 1) % 50 == 0:
+            if e == 0 or (e + 1) % 20 == 0:
                 generate_visual_reports(exps)
             
             gc.collect()
@@ -216,3 +216,7 @@ def main():
         generate_visual_reports(exps)
 
 if __name__ == "__main__": main()
+
+#NUEVAS ACTUALZIACIONES 
+#OJOOOOOO
+#REVISAAAAAAR
